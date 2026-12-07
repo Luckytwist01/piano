@@ -87,9 +87,9 @@
                <nav class="hidden md:flex items-center space-x-6 flex-1">
     <a href="../index.html" class="nav-link">成人钢琴课</a>
     <a href="free-courses.html" class="nav-link">免费课程</a>
+    <a href="rcm-courses.html" class="nav-link">RCM课程</a>
     <a href="about.html" class="nav-link">关于老师</a>
     <a href="contact.html" class="nav-link">联系我们</a>
-    <a href="rcm-courses.html" class="nav-link">RCM课程</a>
     <a href="student.html" class="nav-link">学生作品</a>
     <a href="music-share.html" class="nav-link">音乐分享</a>
 </nav>
@@ -100,9 +100,9 @@
     <div class="flex flex-col space-y-4">
         <a href="../index.html" class="nav-link">成人钢琴课</a>
         <a href="free-courses.html" class="nav-link">免费课程</a>
+        <a href="rcm-courses.html" class="nav-link">RCM课程</a>
         <a href="about.html" class="nav-link">关于老师</a>
         <a href="contact.html" class="nav-link">联系我们</a>
-        <a href="rcm-courses.html" class="nav-link">RCM课程</a>
         <a href="student.html" class="nav-link">学生作品</a>
         <a href="music-share.html" class="nav-link">音乐分享</a>
     </div>
@@ -198,7 +198,7 @@
                             <audio controls class="w-full mb-4 border border-purpleAccent rounded p-2 bg-lightPurple">
                                 <source src="./music/original-summer.mp3" type="audio/mpeg">
                                 你的浏览器不支持音频播放
-                            
+                            </audio>
                             <p class="text-gray-600 text-sm flex items-center">
                                 <i class="fa fa-info-circle text-green-accent mr-2"></i> 原创音乐加载说明：将音频文件按路径存放（./music/目录下）即可正常播放
                             </p>
@@ -208,7 +208,7 @@
                             <audio controls class="w-full border border-purpleAccent rounded p-2 bg-lightPurple">
                                 <source src="./music/original-star.mp3" type="audio/mpeg">
                                 你的浏览器不支持音频播放
-                            
+                            </audio>
                         </div>
                     </div>
                 </div>
@@ -270,6 +270,12 @@
                 }
             });
         }
+    </script>
+    <script>
+        // 禁用右键菜单（只防顺手复制，F12 / 查看源代码仍能看到代码）
+        document.addEventListener('contextmenu', function (e) {
+            e.preventDefault();
+        });
     </script>
 </body>
 </html>
