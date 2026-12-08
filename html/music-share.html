@@ -140,23 +140,34 @@
 
         <!-- 大屏左右分栏，手机单列 -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
-            <!-- 左侧：YouTube频道，垂直竖排4张卡片 -->
-            <div>
+            <!-- 左侧：上面音乐表演，下面YouTube频道 -->
+            <div class="flex flex-col gap-10">
+                <!-- 音乐表演 -->
+                <div>
+                    <h2 class="section-title">
+                        <i class="fa fa-play-circle text-green-accent mr-3"></i> 音乐表演
+                    </h2>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="music-card text-center">
+                            <p class="font-semibold text-base mb-2">表演视频 1</p>
+                            <p class="text-gray-500 text-sm">待添加：把 YouTube 链接发我，嵌进来就能点开看</p>
+                        </div>
+                        <div class="music-card text-center">
+                            <p class="font-semibold text-base mb-2">表演视频 2</p>
+                            <p class="text-gray-500 text-sm">待添加：把 YouTube 链接发我，嵌进来就能点开看</p>
+                        </div>
+                        <div class="music-card text-center">
+                            <p class="font-semibold text-base mb-2">表演视频 3</p>
+                            <p class="text-gray-500 text-sm">待添加：把 YouTube 链接发我，嵌进来就能点开看</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- YouTube音乐频道 -->
+                <div>
                 <h2 class="section-title">
                     <i class="fa fa-youtube-play text-green-accent mr-3"></i> YouTube音乐频道
                 </h2>
                 <div class="flex flex-col gap-6">
-                    <div class="music-card border-l-4 border-purple">
-                        <span class="bg-purpleAccent text-white text-xs px-3 py-1 rounded-full inline-block mb-3">推荐</span>
-                        <p class="font-semibold text-lg mb-2">成人钢琴免费课程</p>
-                        <p class="text-gray-600 text-sm mb-3">频道全称：@LucyPiano </p>
-                        <a href="https://www.youtube.com/你的频道链接" target="_blank" class="text-purple hover:text-gold transition-colors flex items-center text-sm">
-                            <i class="fa fa-external-link text-green-accent mr-2"></i> 访问频道
-                        </a>
-                        <p class="text-purple mt-3 text-sm flex items-center font-medium">
-                            <i class="fa fa-star text-gold mr-2"></i> 免费入门课程
-                        </p>
-                    </div>
                     <div class="music-card">
                         <p class="font-semibold text-lg mb-2">冥想助眠疗愈音乐</p>
                         <p class="text-gray-600 text-sm mb-3">频道全称：@SoundBlossom-SleepMoon</p>
@@ -183,6 +194,7 @@
                 <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold text-center mt-8">
                     <p class="text-purple font-medium">欢迎收听+支持+免费订阅音乐频道</p>
                 </div>
+                </div>
             </div>
 
             <!-- 右侧：上面原创歌曲，下面K歌作品 -->
@@ -194,17 +206,14 @@
                     </h2>
                     <div class="grid grid-cols-1 gap-6">
                         <div class="music-card">
-                            <p class="font-semibold text-lg mb-4">《夏日晚风》- 原创单曲</p>
+                            <p class="font-semibold text-lg mb-4">《夏日晚风》 – 原创歌曲 – Lucy 作曲</p>
                             <audio controls class="w-full mb-4 border border-purpleAccent rounded p-2 bg-lightPurple">
                                 <source src="./music/original-summer.mp3" type="audio/mpeg">
                                 你的浏览器不支持音频播放
                             </audio>
-                            <p class="text-gray-600 text-sm flex items-center">
-                                <i class="fa fa-info-circle text-green-accent mr-2"></i> 原创音乐加载说明：将音频文件按路径存放（./music/目录下）即可正常播放
-                            </p>
                         </div>
                         <div class="music-card">
-                            <p class="font-semibold text-lg mb-4">《星空下的歌》- 原创单曲</p>
+                            <p class="font-semibold text-lg mb-4">《星空下的歌》 – 原创歌曲 – Lucy 作曲</p>
                             <audio controls class="w-full border border-purpleAccent rounded p-2 bg-lightPurple">
                                 <source src="./music/original-star.mp3" type="audio/mpeg">
                                 你的浏览器不支持音频播放
